@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New to LuHi Summer Camps? Start Here | LuHi Summer Programs</title>
+<meta name="description" content="A first-time family's guide to LuHi Summer Programs in Brookville, NY: programs, a day at camp, what parents need to know, FAQs, and how to enroll or tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Roboto:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+/* ============ Tokens (from luhi-brand-board, measured from luhisummercamps.org) ============ */
+:root{
+  --blue:#005FC5; --blue-deep:#004A9C; --sky:#1DA7E0; --green:#73CC34; --sun:#FFCC3E; --hero-yellow:#FFD64F;
+  --text:#454545; --text-soft:#5E6670; --meta:#6B7480;
+  --cream:#FFF1C9; --mint:#D8F1C6; --powder:#B8D2EF; --ice:#C0E6F7;
+  --page:#FFFFFF; --wash:#EEF4FA; --line:#DCE6F0;
+  --serif:"Lora", Georgia, serif; --sans:"Roboto", system-ui, sans-serif;
+  --wrap:1200px; --gutter:clamp(20px,4vw,40px);
+  --r-lg:20px; --r-md:12px; --r-sm:5px;
+  --img:"https://luhisummercamps.org/wp-content/uploads/";
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--text);background:var(--page);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;color:var(--text);margin:0;line-height:1.15}
+p{margin:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* Section rhythm */
+.sec{padding:clamp(64px,9vw,112px) 0}
+.sec--wash{background:var(--wash)}
+.sec-head{max-width:720px;margin-bottom:clamp(32px,4vw,48px)}
+.sec-head h2{font-size:clamp(34px,4.4vw,52px)}
+.sec-head p{margin-top:16px;font-size:19px;color:var(--text-soft);max-width:62ch}
+
+/* Four-color rule: the logo's quadrants, used as the section marker (as on the live site) */
+.kicker{display:inline-flex;flex-direction:column;gap:10px;margin-bottom:14px;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+.rule{display:block;margin-bottom:22px;width:124px;height:4px;background:linear-gradient(90deg,var(--green) 0 25%,var(--blue) 25% 50%,var(--sun) 50% 75%,var(--sky) 75%)}
+.kicker::before{content:"";width:124px;height:4px;background:linear-gradient(90deg,var(--green) 0 25%,var(--blue) 25% 50%,var(--sun) 50% 75%,var(--sky) 75%)}
+
+/* Buttons (brand: Roboto 900, radius 5) */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:900;font-size:19px;line-height:1.2;padding:14px 26px;border-radius:var(--r-sm);text-decoration:none;border:0;cursor:pointer;transition:background-color .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn--blue{background:var(--blue);color:#fff}.btn--blue:hover{background:var(--blue-deep)}
+.btn--sun{background:var(--sun);color:var(--text)}.btn--sun:hover{background:#F5BE22}
+.btn--sky{background:#0A84C1;color:#fff}.btn--sky:hover{background:#08719F}
+.btn--line{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}.btn--line:hover{background:var(--blue);color:#fff}
+
+/* ============ Header (replicates live site header) ============ */
+.site-head{position:absolute;top:0;left:0;right:0;z-index:50;padding:10px 25px 40px;background:linear-gradient(rgba(0,0,0,.68) 0%,rgba(0,0,0,0) 100%);transition:background-color .4s ease-in-out,padding .4s ease-in-out}
+.site-head.is-stuck{position:fixed;padding:10px 20px 20px;background:rgba(0,95,197,.8)}
+.site-head a{text-decoration:none}
+.head-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:15px;border-bottom:1px solid rgba(255,255,255,.25)}
+.head-social{display:flex;gap:5px}
+.head-social a{width:40px;height:40px;border-radius:7px;display:grid;place-items:center;color:#fff;font-size:20px}
+.head-social .fb{background:var(--blue)}.head-social .yt{background:var(--sun)}.head-social .ig{background:var(--green)}
+.head-util{display:flex;align-items:center;list-style:none;margin:0;padding:0}
+.head-util a{display:block;color:#fff;font-size:16px;line-height:40px;padding:0 12px}
+.head-util a:hover{color:var(--sun)}
+.head-util .login{margin-left:10px;font-weight:700;padding:0 15px;border:2px solid var(--green);border-radius:5px;line-height:36px;display:flex;gap:8px;align-items:center}
+.head-util .login i{color:var(--green)}
+.head-util .login:hover{background:rgba(115,204,52,.22);color:#fff}
+.head-main{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:25px}
+.head-logo img{width:207px;height:auto;display:block}
+.head-nav>ul{display:flex;list-style:none;margin:0;padding:0}
+.head-nav li{position:relative}
+.head-nav .top{display:flex;align-items:center;gap:8px;font:700 20px/40px var(--sans);color:#fff;padding:0 12px;background:none;border:0;cursor:pointer}
+.head-nav .top i{font-size:13px}
+.head-nav li:hover>.top,.head-nav li:focus-within>.top{color:var(--sun)}
+.head-nav .sub{position:absolute;top:100%;left:20px;width:290px;margin:0;padding:20px;list-style:none;background:var(--blue);box-shadow:1px 1px 5px rgba(0,0,0,.2);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .15s,transform .15s,visibility .15s}
+.head-nav li:hover>.sub,.head-nav li:focus-within>.sub{opacity:1;visibility:visible;transform:none}
+.head-nav .sub a{display:block;color:#fff;font-size:18px;line-height:35px;padding:0 10px}
+.head-nav .sub a:hover,.head-nav .sub a:focus-visible{background:var(--sky);color:#fff}
+.head-phone{display:inline-flex;align-items:center;gap:10px;font:700 21px/25px var(--sans);color:#fff;background:rgba(255,255,255,.27);padding:12px 24px;border-radius:7px;white-space:nowrap}
+.head-phone i{color:var(--sun)}
+.head-phone:hover{background:rgba(255,255,255,.38)}
+.head-burger{display:none;width:48px;height:48px;border:0;border-radius:7px;background:rgba(255,255,255,.27);color:#fff;font-size:22px;cursor:pointer}
+.head-mobile{display:none}
+@media (max-width:767px){.head-util li:not(:last-child){display:none}.site-head{padding:10px 16px 30px}.head-logo img{width:170px}}
+@media (max-width:1180px){.head-nav .top{font-size:17px;padding:0 9px}.head-phone{font-size:18px;padding:10px 16px}}
+@media (max-width:1100px){.head-logo img{width:170px}.head-nav .top{font-size:16px;padding:0 7px;gap:6px}.head-phone{font-size:17px;padding:10px 14px}.head-main{gap:12px}}
+@media (max-width:900px){
+  .head-nav,.head-phone{display:none}
+  .head-main{margin-top:15px}
+  .head-burger{display:grid;place-items:center}
+  .head-mobile{position:absolute;left:0;right:0;top:100%;background:var(--blue);padding:16px 25px 24px;max-height:calc(100vh - 90px);overflow:auto}
+  .head-mobile.open{display:block}
+  .head-mobile a{display:block;color:#fff;font-size:18px;line-height:44px;border-bottom:1px solid rgba(255,255,255,.18)}
+  .head-mobile b{display:block;color:#FFE79E;font-size:15px;margin-top:14px}
+  .head-mobile .head-phone{display:inline-flex;margin-top:18px;border:0;line-height:25px;font-size:20px}
+}
+
+/* ============ Hero ============ */
+.hero{position:relative;color:#fff;background:#1d2a3a;padding:clamp(200px,19vw,250px) 0 clamp(120px,14vw,160px);overflow:hidden}
+.hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,26,52,.86) 0%,rgba(8,26,52,.62) 48%,rgba(8,26,52,.25) 100%);z-index:1}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{color:#fff;font-size:clamp(42px,5.6vw,72px);line-height:1.06;max-width:15ch}
+.hero h1 span{display:block;color:var(--hero-yellow)}
+.hero__lede{margin-top:24px;font-size:clamp(18px,1.6vw,21px);max-width:52ch;color:rgba(255,255,255,.92)}
+.hero__ctas{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+/* paper-tear edge: same image the live site uses under inner-page heroes */
+.tear{position:absolute;left:0;bottom:-1px;width:100%;height:auto;z-index:3;pointer-events:none}
+
+/* Start path: the page is a sequence for a new family, so numbering is earned here */
+.path{position:relative;z-index:4;margin-top:-64px}
+.path ol{list-style:none;margin:0;padding:10px;display:grid;grid-template-columns:repeat(6,1fr);gap:6px;background:#fff;border-radius:var(--r-lg);box-shadow:0 18px 50px rgba(0,0,0,.14),0 2px 6px rgba(0,0,0,.06)}
+.path a{display:flex;flex-direction:column;gap:6px;padding:16px 16px 14px;border-radius:var(--r-md);text-decoration:none;color:var(--text);height:100%;transition:background-color .15s}
+.path a:hover{background:var(--wash)}
+.path .n{font-family:var(--serif);font-weight:700;font-size:15px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.path li:nth-child(4n+1) .n{background:var(--green);color:#1f2933}
+.path li:nth-child(4n+2) .n{background:var(--sky);color:#1f2933}
+.path li:nth-child(4n+3) .n{background:var(--sun);color:#1f2933}
+.path li:nth-child(4n+4) .n{background:var(--blue)}
+.path b{font-weight:700;font-size:16px;line-height:1.3}
+.path small{font-size:14px;color:var(--meta);line-height:1.35}
+@media (max-width:1000px){.path ol{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.path ol{grid-template-columns:1fr 1fr}.path small{display:none}}
+
+/* ============ Intro ============ */
+.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,80px);align-items:center}
+.intro h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:22px}
+.intro p+p{margin-top:16px}
+.intro__media{position:relative}
+.intro__media img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:var(--r-lg)}
+.facts{margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:0;border-top:1px solid var(--line)}
+.facts div{padding:18px 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0;margin-right:0}
+.facts dt{font-family:var(--serif);font-weight:700;font-size:30px;color:var(--blue);line-height:1.1}
+.facts dd{margin:4px 0 0;font-size:15px;color:var(--meta);line-height:1.35}
+@media (max-width:900px){.intro{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr;row-gap:8px}.facts div:nth-child(2){border-right:0}}
+
+/* ============ Programs ============ */
+.advisor{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center;background:var(--blue);color:#fff;border-radius:var(--r-lg);padding:clamp(28px,4vw,48px);margin-bottom:clamp(48px,6vw,72px);position:relative;overflow:hidden}
+.advisor h3{color:#fff;font-size:clamp(26px,2.8vw,34px)}
+.advisor p{margin-top:14px;color:rgba(255,255,255,.9);max-width:44ch}
+.advisor ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px;font-size:16px}
+.advisor li{display:flex;gap:12px;align-items:baseline}
+.advisor li i{color:var(--hero-yellow);width:18px}
+/* Chat embed: matches the live LuHi advisor UI. Replace .chat with the advisor iframe. */
+.chat{background:#fff;border-radius:var(--r-md);box-shadow:0 20px 40px rgba(0,0,0,.22);color:#1f2933;display:flex;flex-direction:column;min-height:300px}
+.chat__top{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #e6e9ee;font-weight:700;font-size:15px}
+.chat__top img{width:28px;height:28px}
+.chat__top .dot{margin-left:auto;font-weight:500;font-size:13px;color:#237023;display:flex;align-items:center;gap:6px}
+.chat__top .dot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+.chat__body{padding:20px 18px;flex:1}
+.chat .bubble{color:#1f2933;margin:0;background:#eef1f5;border-radius:12px;padding:14px 16px;font-size:16px;line-height:1.55;max-width:88%}
+.chat .bubble+.bubble{margin-top:10px}
+.chat__form{display:flex;gap:10px;padding:16px 18px;border-top:1px solid #e6e9ee}
+.chat__form input{flex:1;font:inherit;font-size:16px;padding:11px 14px;border:1px solid #6b7480;border-radius:6px;min-width:0}
+.chat__form button{width:52px;border:0;border-radius:8px;background:var(--blue);color:#fff;font-size:18px;cursor:pointer}
+.chat__form button:hover{background:var(--blue-deep)}
+@media (max-width:900px){.advisor{grid-template-columns:1fr}}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border:2px solid #E6EDF4;border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:var(--text);transition:border-color .15s,transform .2s}
+.card:hover{border-color:currentColor;transform:translateY(-3px)}
+.card__img{background:#EDF1F5;aspect-ratio:445/290;border-bottom:8px solid var(--c)}
+.card__img img{width:100%;height:100%;object-fit:contain}
+.card__body{padding:22px 24px 26px}
+.card h3{font-size:26px;color:var(--text)}
+.card p{margin-top:10px;font-size:16px;line-height:1.55;color:var(--text-soft)}
+.card .more{margin-top:14px;display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:15px;color:var(--c-text,var(--c))}
+.card--ath{--c:var(--green);--c-text:#3d7a12;color:var(--green)}
+.card--art{--c:var(--sky);--c-text:#0b76a6;color:var(--sky)}
+.card--rec{--c:var(--sun);--c-text:#8a6400;color:var(--sun)}
+.card--stem{--c:var(--blue);color:var(--blue)}
+.card *{color:inherit}.card h3{color:var(--text)}.card p{color:var(--text-soft)}
+#programs{background:#F8F8F8;padding-bottom:clamp(64px,9.9vw,142px)}
+.programs-foot{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding:22px 26px;border-radius:var(--r-md)}
+.programs-foot p{font-size:17px;max-width:64ch}
+.programs-foot a:not(.btn){font-weight:700}
+@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}}
+
+/* ============ A day at LuHi (timeline) ============ */
+.day{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,88px);align-items:start}
+.day__aside{position:sticky;top:32px}
+.day__aside img{margin-top:32px;width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r-lg)}
+#day{padding-top:clamp(64px,9.65vw,139px);padding-bottom:clamp(40px,3.8vw,55px)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:24px 0;border-bottom:2px solid var(--line)}
+.timeline li:first-child{padding-top:4px}
+.timeline time{font-weight:700;font-size:16px;color:var(--meta);padding-top:5px;white-space:nowrap}
+.timeline .key time{color:var(--blue)}
+.timeline h3{font-size:23px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.timeline p{margin-top:6px;font-size:17px;color:var(--text-soft)}
+.pill{font-family:var(--sans);font-weight:700;font-size:13px;color:var(--blue);background:#E3EEFA;padding:3px 10px;border-radius:99px}
+@media (max-width:900px){.day{grid-template-columns:1fr}.day__aside{position:static}.day__aside img{display:none}}
+@media (max-width:560px){.timeline li{grid-template-columns:1fr;gap:4px}}
+
+/* ============ What parents need to know (topic list + detail panel) ============ */
+#know{background:#fff url("assets/know-bg.jpg") center/cover no-repeat}
+.know{display:grid;grid-template-columns:340px 1fr;gap:clamp(20px,3vw,32px);align-items:stretch}
+.topics{display:flex;flex-direction:column;gap:4px;padding:0;margin:0}
+.topic{display:flex;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;font-weight:600;font-size:17px;color:var(--text);background:transparent;border:0;border-radius:var(--r-md);padding:13px 16px;cursor:pointer;transition:background-color .15s}
+.topic i{width:38px;height:38px;flex:none;border-radius:10px;display:grid;place-items:center;font-size:16px;background:var(--t);color:var(--ti)}
+.topic::after{content:"\f105";font-family:"Font Awesome 6 Free";font-weight:900;margin-left:auto;color:var(--meta);opacity:0;transition:opacity .15s}
+.topic:hover{background:#fff}
+.topic[aria-selected="true"]{background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.topic[aria-selected="true"]::after{opacity:1;color:var(--blue)}
+.t-green{--t:var(--mint);--ti:#3d7a12}.t-sun{--t:var(--cream);--ti:#8a6400}.t-sky{--t:var(--ice);--ti:#0b76a6}.t-blue{--t:var(--powder);--ti:var(--blue)}
+.panel{background:var(--green);color:#1F2933;border-radius:var(--r-lg);padding:clamp(28px,4vw,48px);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.panel[hidden]{display:none}
+.panel h3{font-size:clamp(28px,3vw,36px);color:#1F2933}
+.panel .lede{margin-top:12px;font-size:19px;color:#1F2933;max-width:58ch}
+.panel dl{margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.panel dl div{background:#fff;padding:18px 20px}
+.panel dt{font-weight:700;font-size:15px;color:var(--text)}
+.panel dd{margin:4px 0 0;font-size:16px;line-height:1.5;color:var(--text-soft)}
+.panel .go{margin-top:28px;display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:16px;color:#1F2933;text-decoration:none}
+.panel .go:hover{text-decoration:underline;text-underline-offset:4px}
+.panel.t-green{--pc:var(--green)}.panel.t-sun{--pc:var(--sun)}.panel.t-sky{--pc:var(--sky)}.panel.t-blue{--pc:var(--blue)}
+@media (max-width:900px){
+  .know{grid-template-columns:1fr}
+  .topics{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 calc(var(--gutter)*-1);padding-left:var(--gutter);padding-right:var(--gutter)}
+  .topic{flex:none;width:auto;scroll-snap-align:start;padding:10px 14px;font-size:15px;white-space:nowrap}
+  .topic i{width:30px;height:30px;font-size:13px}
+  .topic::after{display:none}
+}
+@media (max-width:560px){.panel dl{grid-template-columns:1fr}}
+
+/* ============ Testimonial ============ */
+.quote{background:var(--blue);color:#fff;position:relative;overflow:hidden;isolation:isolate;padding:clamp(64px,10.9vw,157px) 0 clamp(64px,11.2vw,161px)}
+.quote::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.1;background:url("assets/sunburst.png") center calc(50% - 15px)/max(100.4%,900px) auto no-repeat;pointer-events:none}
+.quote .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.quote__mark{font-family:var(--serif);font-weight:700;font-size:clamp(140px,16vw,220px);line-height:.7;color:var(--hero-yellow);margin-top:.09em}
+.quote blockquote{margin:0}
+.quote blockquote p{font-family:var(--serif);font-weight:500;font-size:clamp(24px,2.8vw,34px);line-height:1.5;color:#fff}
+.quote figcaption{margin-top:28px;display:flex;align-items:center;gap:16px}
+.quote .avatar{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:20px;color:#fff;border:2px solid var(--hero-yellow)}
+.quote figcaption b{display:block;font-size:17px}
+.quote figcaption span{font-size:15px;color:#fff}
+@media (max-width:700px){.quote .wrap{grid-template-columns:1fr}.quote__mark{font-size:120px;height:60px}}
+
+/* ============ Team ============ */
+.director{display:grid;grid-template-columns:minmax(260px,439px) 1fr;gap:clamp(32px,4.1vw,59px);align-items:center}
+.director__photo{position:relative}
+.director__photo img{width:100%;aspect-ratio:439/500;object-fit:cover;object-position:top;border-radius:var(--r-lg)}
+.director h3{font-size:clamp(30px,3.4vw,40px)}
+.director .role{margin-top:6px;font-weight:600;color:var(--blue);font-size:17px}
+.director p.bio{margin-top:20px;max-width:60ch}
+.director p.bio+p.bio{margin-top:14px}
+.director .actions{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.director .actions a.mail{font-weight:600;font-size:16px}
+@media (max-width:800px){.director{grid-template-columns:1fr}.director__photo{max-width:340px}}
+
+/* ============ FAQ (matches live site accordion) ============ */
+.faq{max-width:900px}
+.faq details{margin-bottom:5px}
+.faq summary{list-style:none;display:flex;align-items:center;gap:14px;background:var(--blue);color:#fff;font-weight:600;font-size:17px;line-height:1.35;padding:16px 18px;cursor:pointer;border:1px solid rgba(0,0,0,.02)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:var(--blue-deep)}
+.faq summary .ic{width:14px;flex:none;font-size:14px}
+.faq summary .ic .fa-minus{display:none}
+.faq details[open] .ic .fa-plus{display:none}
+.faq details[open] .ic .fa-minus{display:inline}
+.faq summary .chev{margin-left:auto;font-size:15px;transition:transform .2s}
+.faq details[open] .chev{transform:rotate(90deg)}
+.faq .ans{border:1px solid #eee;border-top:0;padding:18px 20px;font-size:16.5px;line-height:1.7;color:#333}
+.faq .ans p+p{margin-top:10px}
+.faq-foot{margin-top:24px;font-size:17px}
+.faq-foot a{font-weight:700}
+
+/* ============ Gallery ============ */
+.gal-head{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-bottom:36px}
+.gal-head .sec-head{margin-bottom:0}
+.seg{display:inline-flex;background:#fff;padding:6px;border-radius:var(--r-md);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.seg button{font:inherit;font-weight:700;font-size:17px;border:0;background:transparent;color:var(--text);padding:12px 22px;border-radius:8px;cursor:pointer;transition:background-color .15s,color .15s}
+.seg button[aria-selected="true"]{background:var(--blue);color:#fff}
+.seg button:not([aria-selected="true"]):hover{background:var(--wash)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,230px);gap:18px}
+.grid[hidden]{display:none}
+.grid figure{margin:0;position:relative;border-radius:var(--r-lg);overflow:hidden;background:#dfe7ef}
+.grid figure img{width:100%;height:100%;object-fit:cover}
+.grid figure.tall{grid-row:span 2}
+.grid figure.wide{grid-column:span 2}
+.grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);color:var(--text);font-weight:600;font-size:14px;padding:5px 11px;border-radius:6px}
+@media (max-width:900px){.grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.grid figure.wide{grid-column:span 2}}
+
+/* ============ Next steps ============ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{display:flex;gap:18px;align-items:flex-start;padding:26px;border-radius:var(--r-lg);text-decoration:none;color:var(--text);background:var(--bg);transition:transform .2s,box-shadow .2s}
+.step:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.step > i{width:52px;height:52px;flex:none;border-radius:12px;display:grid;place-items:center;font-size:21px;background:var(--ic);color:var(--icc)}
+.step h3{font-size:23px}
+.step p{margin-top:6px;font-size:16px;line-height:1.5;color:var(--text)}
+.step .go{margin-top:12px;display:inline-flex;gap:8px;align-items:center;font-weight:900;font-size:15px;color:var(--blue-deep)}
+.step--enroll{--bg:var(--cream);--ic:var(--sun);--icc:var(--text)}
+.step--info{--bg:var(--powder);--ic:var(--blue);--icc:#fff}
+.step--tour{--bg:var(--mint);--ic:var(--green);--icc:#fff}
+@media (max-width:900px){.steps{grid-template-columns:1fr}}
+
+/* ============ Footer (matches live site footer) ============ */
+.site-foot{background:#ECECEC;color:var(--text)}
+.foot-bar{display:grid;grid-template-columns:repeat(4,1fr);height:16px}
+.foot-bar span:nth-child(1){background:var(--green)}.foot-bar span:nth-child(2){background:var(--sky)}.foot-bar span:nth-child(3){background:var(--sun)}.foot-bar span:nth-child(4){background:var(--blue)}
+.foot-in{max-width:1210px;margin:0 auto;padding:0 var(--gutter)}
+.foot-top{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:flex-start;justify-content:space-between;padding-top:54px}
+.foot-top img{width:300px;height:auto}
+.foot-cta{text-align:right}
+.foot-cta h2{font-size:32px;line-height:38px}
+.foot-cta .btns{margin-top:30px;display:flex;flex-wrap:wrap;gap:20px;justify-content:flex-end}
+.btn--grass{background:var(--green);color:#fff}.btn--grass:hover{background:#62B52A}
+.foot-mid{display:flex;flex-wrap:wrap;gap:32px 30px;justify-content:space-between;padding:20px var(--gutter) 40px}
+.foot-contact{display:grid;grid-template-columns:repeat(3,226px);gap:30px;padding:34px 0 0 20px}
+.foot-contact div::before{content:"";display:block;width:18px;height:3px;background:var(--sky);margin-bottom:24px}
+.foot-contact h4{font-family:var(--sans);font-weight:700;font-size:17.6px;line-height:23px;text-transform:uppercase;color:var(--text)}
+.foot-contact p{margin-top:20px;font-size:19px;line-height:25px}
+.foot-contact a{color:var(--blue);text-decoration:none}
+.foot-contact a:hover{text-decoration:underline}
+.foot-social{text-align:right}
+.foot-social h3{font-family:var(--sans);font-weight:700;font-size:16px;line-height:25px;text-transform:uppercase;color:var(--text)}
+.foot-social .icons{margin-top:20px;display:flex;gap:5px;justify-content:flex-end}
+.foot-social a{width:40px;height:40px;border-radius:7px;display:grid;place-items:center;color:#fff;font-size:20px;text-decoration:none;transition:opacity .15s}
+.foot-social a:hover{opacity:.85}
+.foot-social .fb{background:var(--blue)}.foot-social .yt{background:var(--sun)}.foot-social .ig{background:var(--green)}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:10px var(--gutter) 14px;font-size:14.4px;line-height:25px}
+.foot-bottom a{color:var(--blue);text-decoration:none}
+.foot-bottom nav{display:flex}
+.foot-bottom nav a{color:var(--text);font-weight:600;padding:8px 10px}
+.foot-bottom nav a:hover{color:var(--blue)}
+@media (max-width:1100px){.foot-contact{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:767px){
+  .foot-top,.foot-mid,.foot-bottom{flex-direction:column;align-items:center;text-align:center}
+  .foot-cta,.foot-social{text-align:center}.foot-cta .btns,.foot-social .icons{justify-content:center}
+  .foot-contact{grid-template-columns:1fr;text-align:center;padding-left:0}.foot-contact div::before{margin:0 auto 18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" id="site-head">
+  <div class="head-top">
+    <div class="head-social">
+      <a class="fb" href="https://www.facebook.com/WelcomeToLuHi/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      <a class="yt" href="https://www.youtube.com/@luhisummerprograms9881" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+      <a class="ig" href="https://www.instagram.com/luhisummerpro/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+    </div>
+    <ul class="head-util">
+      <li><a href="https://luhisummercamps.org/blog/">Blog</a></li>
+      <li><a href="https://luhisummercamps.org/join-our-staff/">Join Our Staff</a></li>
+      <li><a href="https://luhisummercamps.org/faqs/">FAQs</a></li>
+      <li><a href="https://www.longislandlutheran.org/">College Prep School</a></li>
+      <li><a class="login" href="https://luhi.campbrainregistration.com/"><i class="fa-solid fa-people-group" aria-hidden="true"></i>LOGIN</a></li>
+    </ul>
+  </div>
+  <div class="head-main">
+    <a class="head-logo" href="https://luhisummercamps.org/" aria-label="LuHi Summer Programs home"><img src="https://luhisummercamps.org/wp-content/uploads/2023/12/LuHi-Summer-Camps-logo.webp" alt="LuHi Summer Programs" width="207" height="57"></a>
+    <nav class="head-nav" aria-label="Main"><ul><li><a class="top" href="https://luhisummercamps.org/enroll/">Enroll<i class="fa-solid fa-caret-down" aria-hidden="true"></i></a><ul class="sub"><li><a href="https://luhisummercamps.org/enroll/">Enroll</a></li><li><a href="https://luhisummercamps.org/enroll/pricing/">Pricing</a></li></ul></li><li><button class="top" type="button">Explore<i class="fa-solid fa-caret-down" aria-hidden="true"></i></button><ul class="sub"><li><a href="https://luhisummercamps.org/explore/meet-the-staff/">Meet the Staff</a></li><li><a href="https://luhisummercamps.org/explore/campus-facilities/">Campus &amp; Facilities</a></li><li><a href="https://luhisummercamps.org/explore/transportation/">Transportation</a></li><li><a href="https://luhisummercamps.org/explore/health-safety/">Health &amp; Safety</a></li><li><a href="https://luhisummercamps.org/explore/lunch/">Lunch</a></li><li><a href="https://luhisummercamps.org/explore/schedule/">Schedule</a></li><li><a href="https://luhisummercamps.org/explore/history/">History</a></li><li><a href="https://luhisummercamps.org/explore/gift-certificates/">Gift Certificates</a></li><li><a href="https://luhisummercamps.org/explore/program-plus-extended-care/">Program Plus- Extended Care</a></li></ul></li><li><a class="top" href="https://luhisummercamps.org/programs/">Programs<i class="fa-solid fa-caret-down" aria-hidden="true"></i></a><ul class="sub"><li><a href="https://luhisummercamps.org/programs/">All Programs</a></li><li><a href="https://luhisummercamps.org/programs/luhi-country-day-camp/">LuHi Country Day Camp</a></li><li><a href="https://luhisummercamps.org/programs/athletics/">Athletics</a></li><li><a href="https://luhisummercamps.org/programs/arts/">Arts</a></li><li><a href="https://luhisummercamps.org/programs/recreation/">Recreation</a></li><li><a href="https://luhisummercamps.org/programs/stem/">STEM</a></li></ul></li><li><button class="top" type="button">Academies<i class="fa-solid fa-caret-down" aria-hidden="true"></i></button><ul class="sub"><li><a href="https://luhisummercamps.org/basketball-academy/">Basketball Academy</a></li><li><a href="https://luhisummercamps.org/programs/dance-academy/">Dance Academy</a></li></ul></li><li><a class="top" href="https://luhisummercamps.org/contact/">Contact<i class="fa-solid fa-caret-down" aria-hidden="true"></i></a><ul class="sub"><li><a href="https://luhisummercamps.org/contact/">Contact</a></li><li><a href="https://luhisummercamps.org/plan-a-tour/">Plan a Tour</a></li></ul></li></ul></nav>
+    <a class="head-phone" href="tel:5166261100"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i>516.626.1100</a>
+    <button class="head-burger" type="button" aria-expanded="false" aria-controls="head-mobile" aria-label="Open menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+  <nav class="head-mobile" id="head-mobile" aria-label="Mobile"><b>Enroll</b><a href="https://luhisummercamps.org/enroll/">Enroll</a><a href="https://luhisummercamps.org/enroll/pricing/">Pricing</a><b>Explore</b><a href="https://luhisummercamps.org/explore/meet-the-staff/">Meet the Staff</a><a href="https://luhisummercamps.org/explore/campus-facilities/">Campus &amp; Facilities</a><a href="https://luhisummercamps.org/explore/transportation/">Transportation</a><a href="https://luhisummercamps.org/explore/health-safety/">Health &amp; Safety</a><a href="https://luhisummercamps.org/explore/lunch/">Lunch</a><a href="https://luhisummercamps.org/explore/schedule/">Schedule</a><a href="https://luhisummercamps.org/explore/history/">History</a><a href="https://luhisummercamps.org/explore/gift-certificates/">Gift Certificates</a><a href="https://luhisummercamps.org/explore/program-plus-extended-care/">Program Plus- Extended Care</a><b>Programs</b><a href="https://luhisummercamps.org/programs/">All Programs</a><a href="https://luhisummercamps.org/programs/luhi-country-day-camp/">LuHi Country Day Camp</a><a href="https://luhisummercamps.org/programs/athletics/">Athletics</a><a href="https://luhisummercamps.org/programs/arts/">Arts</a><a href="https://luhisummercamps.org/programs/recreation/">Recreation</a><a href="https://luhisummercamps.org/programs/stem/">STEM</a><b>Academies</b><a href="https://luhisummercamps.org/basketball-academy/">Basketball Academy</a><a href="https://luhisummercamps.org/programs/dance-academy/">Dance Academy</a><b>Contact</b><a href="https://luhisummercamps.org/contact/">Contact</a><a href="https://luhisummercamps.org/plan-a-tour/">Plan a Tour</a>
+    <b>More</b><a href="https://luhisummercamps.org/blog/">Blog</a><a href="https://luhisummercamps.org/join-our-staff/">Join Our Staff</a><a href="https://luhisummercamps.org/faqs/">FAQs</a><a href="https://www.longislandlutheran.org/">College Prep School</a><a href="https://luhi.campbrainregistration.com/">Login</a>
+    <a class="head-phone" href="tel:5166261100"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i>516.626.1100</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero__bg" src="https://luhisummercamps.org/wp-content/uploads/2024/02/luhi-country-day-header-scaled.jpg" alt="" fetchpriority="high">
+  <div class="wrap">
+    <h1 id="hero-title">New to LuHi Summer Camps? <span>Start here!</span></h1>
+    <p class="hero__lede">Everything a first-time family needs in one place: how to pick a program, what a camp day looks like, and the practical details parents ask about most.</p>
+    <div class="hero__ctas">
+      <a class="btn btn--sun" href="https://luhisummercamps.org/enroll/"><i class="fa-solid fa-pencil" aria-hidden="true"></i>Enroll Now</a>
+      <a class="btn btn--sky" href="https://luhisummercamps.org/plan-a-tour/"><i class="fa-regular fa-calendar-days" aria-hidden="true"></i>Schedule a Tour</a>
+    </div>
+  </div>
+  <img class="tear" src="https://luhisummercamps.org/wp-content/uploads/2026/08/hero-bottom-tear-internal1.png" alt="" width="1920" height="37">
+</section>
+
+<!-- START PATH -->
+<nav class="path wrap" aria-label="On this page">
+  <ol>
+    <li><a href="#programs"><span class="n">1</span><b>Pick a program</b><small>20+ choices in 4 areas</small></a></li>
+    <li><a href="#day"><span class="n">2</span><b>See a camp day</b><small>Arrival to pick-up</small></a></li>
+    <li><a href="#know"><span class="n">3</span><b>Parent essentials</b><small>Buses, lunch, forms</small></a></li>
+    <li><a href="#team"><span class="n">4</span><b>Meet the team</b><small>Who runs camp</small></a></li>
+    <li><a href="#faq"><span class="n">5</span><b>Read the FAQs</b><small>Quick answers</small></a></li>
+    <li><a href="#next"><span class="n">6</span><b>Take the next step</b><small>Enroll, ask, or tour</small></a></li>
+  </ol>
+</nav>
+
+<!-- INTRO -->
+<section class="sec" aria-labelledby="intro-title">
+  <div class="wrap intro">
+    <div>
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="intro-title">A day camp where kids follow what they love</h2>
+      <p>For 60 years, Long Island families have spent their summers on our 32-acre campus in Brookville. Campers pick a program built around one interest (a sport, an art form, a STEM field) and spend two weeks learning it from directors who work in that field. Programs are open to Pre-K through grade 12.</p>
+      <p>It's day camp, so kids get the best parts of camp during the day and come home to family every evening and weekend. Most families mix and match programs across our four sessions to build their own summer.</p>
+      <dl class="facts">
+        <div><dt>60</dt><dd>years on<br>Long Island</dd></div>
+        <div><dt>32</dt><dd>acre campus<br>in Brookville</dd></div>
+        <div><dt>20+</dt><dd>programs in<br>4 areas</dd></div>
+        <div><dt>4</dt><dd>2-week<br>sessions</dd></div>
+      </dl>
+    </div>
+    <div class="intro__media">
+      <img src="https://luhisummercamps.org/wp-content/uploads/2024/02/enroll-scaled.jpg" alt="Campers together on the LuHi campus" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="sec sec--wash" id="programs" aria-labelledby="programs-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="programs-title">Find the right program for your camper</h2>
+      <p>Specialty programs run in 2-week sessions, grouped by grade. Younger campers (Pre-K to grade 8) can also join LuHi Country Day, our traditional day camp, one week at a time.</p>
+    </div>
+
+    <div class="advisor">
+      <div>
+        <h3>Not sure where to start?</h3>
+        <p>Chat with the LuHi Program Advisor. It asks a few quick questions about your child, then suggests programs that fit.</p>
+        <ul>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Takes about 2 minutes</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Matches by grade, interests, and dates</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Links straight to each program page</li>
+        </ul>
+      </div>
+      <!-- EMBED SLOT: replace this .chat block with the AI Program Advisor iframe -->
+      <div class="chat" role="region" aria-label="LuHi Program Advisor">
+        <div class="chat__top"><img src="assets/icon.svg" alt="">LuHi Program Advisor<span class="dot">Online</span></div>
+        <div class="chat__body">
+          <p class="bubble">Hi! I'm the LuHi program advisor. I'll ask you a few quick questions to better understand your child and provide personalized program recommendations.</p>
+          <p class="bubble">To get started, what's your name?</p>
+        </div>
+        <form class="chat__form" onsubmit="return false">
+          <label class="skip" for="advisor-name">Your first name</label>
+          <input id="advisor-name" type="text" placeholder="Your first name" autocomplete="given-name">
+          <button type="submit" aria-label="Send"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="cards">
+      <a class="card card--ath" href="https://luhisummercamps.org/programs/athletics/">
+        <div class="card__img"><img src="https://luhisummercamps.org/wp-content/uploads/2023/11/featured-athletics.png" alt="" loading="lazy"></div>
+        <div class="card__body"><h3>Athletics</h3><p>Basketball, Tennis, Soccer, Equestrian, Golf, Fencing &amp; more.</p><span class="more">Explore Athletics <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></div>
+      </a>
+      <a class="card card--art" href="https://luhisummercamps.org/programs/arts/">
+        <div class="card__img"><img src="https://luhisummercamps.org/wp-content/uploads/2026/11/featured-arts.webp" alt="" loading="lazy"></div>
+        <div class="card__body"><h3>Arts</h3><p>Dance, Theatre, Visual Arts, Fashion Design, Kickline.</p><span class="more">Explore Arts <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></div>
+      </a>
+      <a class="card card--rec" href="https://luhisummercamps.org/programs/recreation/">
+        <div class="card__img"><img src="https://luhisummercamps.org/wp-content/uploads/2023/11/featured-recreation.png" alt="" loading="lazy"></div>
+        <div class="card__body"><h3>Recreation</h3><p>Adventures on the Road, Here's to Me!, Counselor in Training.</p><span class="more">Explore Recreation <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></div>
+      </a>
+      <a class="card card--stem" href="https://luhisummercamps.org/programs/stem/">
+        <div class="card__img"><img src="https://luhisummercamps.org/wp-content/uploads/2023/11/featured-stem.png" alt="" loading="lazy"></div>
+        <div class="card__body"><h3>STEM</h3><p>STEM Select, NXT Generation G.I.F.T., Competitive Gaming.</p><span class="more">Explore STEM <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></div>
+      </a>
+    </div>
+
+    <div class="programs-foot">
+      <p>Filter every program by grade, session dates, and category. Looking for a classic day camp? See <a href="https://luhisummercamps.org/programs/luhi-country-day-camp/">LuHi Country Day</a>.</p>
+      <a class="btn btn--blue" href="https://luhisummercamps.org/programs/">All Programs</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT TO EXPECT -->
+<section class="sec" id="day" aria-labelledby="day-title">
+  <div class="wrap day">
+    <div class="day__aside">
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="day-title" style="font-size:clamp(34px,4.4vw,52px)">A day at LuHi</h2>
+      <p style="margin-top:16px;font-size:19px;color:var(--text-soft)">Camp runs Monday to Friday. Each program sets its own daily schedule, but every camper's day follows this frame.</p>
+      <img src="https://luhisummercamps.org/wp-content/uploads/2026/12/SL2_6995-1.webp" alt="Camper sliding down the waterslide" loading="lazy">
+    </div>
+    <ol class="timeline">
+      <li><time>7:15–8:45am</time><div><h3>AM Program Plus <span class="pill">Optional</span></h3><p>Early drop-off for working families, with a breakfast item.</p></div></li>
+      <li><time>8:50–9:20am</time><div><h3>Arrival</h3><p>Buses and parent drop-off arrive on campus.</p></div></li>
+      <li class="key"><time>9:30am</time><div><h3>Camp day begins</h3><p>Program instruction with directors and coaches who specialize in their field.</p></div></li>
+      <li><time>Midday</time><div><h3>Lunch</h3><p>Hot and cold Lunch Program, or a packed lunch in an insulated bag.</p></div></li>
+      <li><time>Afternoon</time><div><h3>Swim, slides &amp; more program time</h3><p>Lifeguard-supervised swim or waterslide periods in our Olympic-sized outdoor pool.</p></div></li>
+      <li class="key"><time>3:30–3:55pm</time><div><h3>Parent pick-up</h3><p>Campus is closed to early pick-ups during dismissal prep.</p></div></li>
+      <li><time>4:20–4:30pm</time><div><h3>Buses depart</h3><p>You'll get a daily email when buses leave campus.</p></div></li>
+      <li><time>4:45–6:00pm</time><div><h3>PM Program Plus <span class="pill">Optional</span></h3><p>Extended pick-up with an afternoon snack. Parent pick-up only.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- WHAT PARENTS NEED TO KNOW -->
+<section class="sec" id="know" aria-labelledby="know-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="know-title">What parents need to know</h2>
+      <p>Pick a topic to see the details. Each one links to its full page.</p>
+    </div>
+    <div class="know">
+      <div class="topics" role="tablist" aria-label="Parent topics" aria-orientation="vertical">
+        <button class="topic t-green" role="tab" id="tab-bus" aria-controls="p-bus" aria-selected="true"><i class="fa-solid fa-bus" aria-hidden="true"></i>Transportation</button>
+        <button class="topic t-sun" role="tab" id="tab-lunch" aria-controls="p-lunch" aria-selected="false" tabindex="-1"><i class="fa-solid fa-utensils" aria-hidden="true"></i>Lunch</button>
+        <button class="topic t-sky" role="tab" id="tab-care" aria-controls="p-care" aria-selected="false" tabindex="-1"><i class="fa-regular fa-clock" aria-hidden="true"></i>Extended care</button>
+        <button class="topic t-blue" role="tab" id="tab-health" aria-controls="p-health" aria-selected="false" tabindex="-1"><i class="fa-solid fa-kit-medical" aria-hidden="true"></i>Health &amp; safety</button>
+        <button class="topic t-green" role="tab" id="tab-pack" aria-controls="p-pack" aria-selected="false" tabindex="-1"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>What to pack</button>
+        <button class="topic t-sun" role="tab" id="tab-phone" aria-controls="p-phone" aria-selected="false" tabindex="-1"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>Phones &amp; devices</button>
+        <button class="topic t-sky" role="tab" id="tab-touch" aria-controls="p-touch" aria-selected="false" tabindex="-1"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i>Staying in touch</button>
+        <button class="topic t-blue" role="tab" id="tab-pay" aria-controls="p-pay" aria-selected="false" tabindex="-1"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Registration &amp; payment</button>
+      </div>
+
+      <div>
+        <div class="panel t-green" role="tabpanel" id="p-bus" aria-labelledby="tab-bus" tabindex="0">
+          <h3>Transportation</h3>
+          <p class="lede">Bus service is included in tuition. Choose your centralized stop during registration.</p>
+          <dl>
+            <div><dt>Centralized stops</dt><dd>Included. Stops at schools, churches, and public spots across Eastern Queens, Nassau &amp; Western Suffolk.</dd></div>
+            <div><dt>Door to door</dt><dd>$295 per week, per camper, where available. Register 2 weeks before the session.</dd></div>
+            <div><dt>Parent drop-off</dt><dd>Drop off and pick up on campus yourself, and save on tuition.</dd></div>
+            <div><dt>Your bus details</dt><dd>Stop, times, and bus counselor arrive by email the Thursday or Friday before each session.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/explore/transportation/">See bus details <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-sun" role="tabpanel" id="p-lunch" aria-labelledby="tab-lunch" tabindex="0" hidden>
+          <h3>Lunch</h3>
+          <p class="lede">Pack a lunch from home, or sign up for the LuHi Lunch Program.</p>
+          <dl>
+            <div><dt>Lunch Program</dt><dd>Two entrées, a side, fresh fruit, and a drink every day.</dd></div>
+            <div><dt>Price</dt><dd>$130 per 2-week session, or $65 per week for LuHi Country Day.</dd></div>
+            <div><dt>Packed lunch</dt><dd>Welcome every day. Use an insulated bag.</dd></div>
+            <div><dt>Allergies</dt><dd>LuHi is not an allergen-free campus. Peanut butter is served in the cafeteria. A Kosher menu is available.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/explore/lunch/">See the lunch menu <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-sky" role="tabpanel" id="p-care" aria-labelledby="tab-care" tabindex="0" hidden>
+          <h3>Extended care</h3>
+          <p class="lede">Program Plus adds time before and after camp for working families. Sign up for AM, PM, or both.</p>
+          <dl>
+            <div><dt>AM Program Plus</dt><dd>Arrive 7:15–8:45am at the main entrance. Includes a breakfast item.</dd></div>
+            <div><dt>PM Program Plus</dt><dd>Pick up 4:45–6:00pm at the CPAC. Includes a snack. No pick-ups before 4:45pm.</dd></div>
+            <div><dt>Price</dt><dd>$150 per week for AM or PM. $250 per week for both.</dd></div>
+            <div><dt>Good to know</dt><dd>Parent drop-off and pick-up only. Campers attending 7 weeks may get Program Plus free.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/explore/program-plus-extended-care/">About Program Plus <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-blue" role="tabpanel" id="p-health" aria-labelledby="tab-health" tabindex="0" hidden>
+          <h3>Health &amp; safety</h3>
+          <p class="lede">Our Health Office is staffed with Registered Nurses, trainers, and EMTs, on campus every camp day.</p>
+          <dl>
+            <div><dt>Medical staff</dt><dd>RNs and trainers in the Health Office. EMTs placed around campus and on every off-campus trip.</dd></div>
+            <div><dt>Staff</dt><dd>All staff are background-checked and trained in camper safety and emergency procedures.</dd></div>
+            <div><dt>Required forms</dt><dd>Upload a current Physical/Immunization form to CampBrain before the first day. Campers without it can't take part.</dd></div>
+            <div><dt>Medication</dt><dd>Download the Administration of Medication form from the Health &amp; Safety page.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/explore/health-safety/">Health &amp; safety details <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-green" role="tabpanel" id="p-pack" aria-labelledby="tab-pack" tabindex="0" hidden>
+          <h3>What to pack</h3>
+          <p class="lede">Send these every day. Some programs need extra gear, listed on the program page.</p>
+          <dl>
+            <div><dt>Refillable water bottle</dt><dd>Campers move between indoor and outdoor spaces all day.</dd></div>
+            <div><dt>Sunscreen</dt><dd>Our pool and many fields are outdoors.</dd></div>
+            <div><dt>Bathing suit &amp; towel</dt><dd>For daily swim or waterslide periods.</dd></div>
+            <div><dt>Lunch (optional)</dt><dd>In an insulated bag, unless you're on the Lunch Program.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/faqs/">Read the packing FAQ <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-sun" role="tabpanel" id="p-phone" aria-labelledby="tab-phone" tabindex="0" hidden>
+          <h3>Phones &amp; devices</h3>
+          <p class="lede">We strongly encourage leaving phones, games, and valuables at home so campers stay fully engaged.</p>
+          <dl>
+            <div><dt>Why</dt><dd>Activities involve water, paint, clay, and sports that can damage devices.</dd></div>
+            <div><dt>Need to reach your camper?</dt><dd>Call the office. Your camper's program director will call you back.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/faqs/">See all FAQs <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-sky" role="tabpanel" id="p-touch" aria-labelledby="tab-touch" tabindex="0" hidden>
+          <h3>Staying in touch</h3>
+          <p class="lede">Call (516) 626-1100 any time during the camp day, and your camper's program director will call back with an update.</p>
+          <dl>
+            <div><dt>Phone</dt><dd><a href="tel:+15166261100">(516) 626-1100</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:summerprograms@luhi.org">summerprograms@luhi.org</a> (replies may not be immediate)</dd></div>
+            <div><dt>Daily bus email</dt><dd>Sent each afternoon when buses leave campus.</dd></div>
+            <div><dt>Visit together</dt><dd>Join our Summer Kick-Off Event to see campus and meet staff as a family.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/contact/">Contact the office <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="panel t-blue" role="tabpanel" id="p-pay" aria-labelledby="tab-pay" tabindex="0" hidden>
+          <h3>Registration &amp; payment</h3>
+          <p class="lede">Register online through CampBrain. A deposit holds your camper's spot.</p>
+          <dl>
+            <div><dt>Deposit</dt><dd>$250 per program, per camper. $125 per week for LuHi Country Day.</dd></div>
+            <div><dt>Discounts</dt><dd>$50 off each extra Specialty session. Siblings save $25 per week, per camper. Both combine.</dd></div>
+            <div><dt>Payment plans</dt><dd>Monthly or bi-monthly installments. Ask the office for a custom plan.</dd></div>
+            <div><dt>Due date</dt><dd>Paid in full by June 1, 2027.</dd></div>
+          </dl>
+          <a class="go" href="https://luhisummercamps.org/enroll/pricing/">See pricing <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="sec quote" aria-label="Parent testimonial">
+  <div class="wrap">
+    <div class="quote__mark" aria-hidden="true">&ldquo;</div>
+    <figure style="margin:0">
+      <blockquote><p>My daughter came home every day with a new story. By the second week she was asking if she could sign up for another session.</p></blockquote>
+      <figcaption>
+        <span class="avatar" aria-hidden="true"><i class="fa-solid fa-user"></i></span>
+        <span><b>Parent name</b><span>Parent of a 4th grader, Arts &amp; Athletics</span></span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="sec" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="team-title">Meet the director</h2>
+    </div>
+    <div class="director">
+      <div class="director__photo"><img src="https://luhisummercamps.org/wp-content/uploads/2025/10/luhi-jasonwass-headshot.jpg" alt="Jason Wass, Director of Summer Programs" loading="lazy"></div>
+      <div>
+        <h3>Jason Wass</h3>
+        <p class="role">Director of Summer Programs</p>
+        <p class="bio">Jason has spent over 20 years in camps, youth programs, and coaching. At LuHi, he has guided the growth of one of Long Island's premier summer experiences, with a focus on great programming, leadership, and close ties with families.</p>
+        <p class="bio">Before LuHi, he spent over a decade at Sportime directing tennis and camp operations. A former tennis professional, he lives in Massapequa with his wife Julie, their son Danny, and their dog Griffey.</p>
+        <div class="actions">
+          <a class="btn btn--blue" href="https://luhisummercamps.org/explore/meet-the-staff/">Meet the Full Staff</a>
+          <a class="mail" href="mailto:jason.wass@luhi.org">jason.wass@luhi.org</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec--wash" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="faq-title">Questions first-time families ask</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>How many sessions are there?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>LuHi offers four 2-week sessions for Specialty Programs in Athletics, Arts, Recreation, and STEM. LuHi Country Day, our traditional day camp, runs in 1-week increments. Specialty sessions can't be split or prorated.</p></div>
+      </details>
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>What time does the camp day start and end?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>LuHi's Regular Arrival Window for campers is 8:50AM–9:20AM. Camp officially starts at 9:30AM. Regular Parent Pick-Up is between 3:30PM–3:55PM. Buses depart LuHi's campus between 4:20PM–4:30PM. Optional extended care is available through Program Plus.</p></div>
+      </details>
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>How do you help new campers adjust?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>Counselors greet campers each morning, lead icebreakers, and give extra support so every child feels welcome from day one.</p></div>
+      </details>
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>Will my child be with kids the same age?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>Yes. Campers are grouped by age or grade, so activities match their developmental level.</p></div>
+      </details>
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>Do campers swim every day?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>Most programs include daily or regular swim time, supervised by certified lifeguards. Swim schedules vary by program.</p></div>
+      </details>
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>Is the facility air-conditioned? How much time is spent outside?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>Many spaces are air-conditioned, including the Dance Studio, Performing Arts Center, STEM Lab, and Ammerman Gym. Every program schedule balances indoor and outdoor time. Our pool is outdoors.</p></div>
+      </details>
+      <details>
+        <summary><span class="ic" aria-hidden="true"><i class="fa-solid fa-plus"></i><i class="fa-solid fa-minus"></i></span>Can I visit before camp starts?<i class="fa-solid fa-angle-right chev" aria-hidden="true"></i></summary>
+        <div class="ans"><p>Yes. Schedule a private tour of our 32-acre campus any time. Families are also invited to our Summer Kick-Off Event to see campus and meet staff together.</p></div>
+      </details>
+    </div>
+    <p class="faq-foot">More questions? <a href="https://luhisummercamps.org/faqs/">Read all FAQs</a> or call <a href="tel:+15166261100">(516) 626-1100</a>.</p>
+  </div>
+</section>
+
+<!-- PHOTOS -->
+<section class="sec" id="photos" aria-labelledby="photos-title">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="sec-head">
+        <span class="kicker">See LuHi</span>
+        <h2 id="photos-title">Our 32-acre<br>Brookville campus</h2>
+      </div>
+      <div class="seg" role="tablist" aria-label="Photo set">
+        <button role="tab" id="g-tab-c" aria-controls="g-campers" aria-selected="true">Campers in action</button>
+        <button role="tab" id="g-tab-f" aria-controls="g-fac" aria-selected="false" tabindex="-1">Facilities</button>
+      </div>
+    </div>
+
+    <div class="grid" id="g-campers" role="tabpanel" aria-labelledby="g-tab-c">
+      <figure class="tall"><img src="https://luhisummercamps.org/wp-content/uploads/2020/12/B-Baskets-Header.jpg" alt="Campers playing basketball" loading="lazy"></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2020/11/Visual-Arts.jpg" alt="Campers working on visual art" loading="lazy"></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2020/12/Theatre.jpg" alt="Theatre campers performing on stage" loading="lazy"></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2020/12/stem1.jpg" alt="STEM campers building a project" loading="lazy"></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2020/12/Kickline.jpg" alt="Kickline campers performing in the gym" loading="lazy"></figure>
+      <figure class="wide"><img src="https://luhisummercamps.org/wp-content/uploads/2020/12/Dance-e1694798267763.jpg" alt="Dance campers in rehearsal" loading="lazy"></figure>
+    </div>
+
+    <div class="grid" id="g-fac" role="tabpanel" aria-labelledby="g-tab-f" hidden>
+      <figure class="tall"><img src="https://luhisummercamps.org/wp-content/uploads/2024/02/campus--scaled.jpg" alt="Aerial view of the LuHi campus with the pool and main buildings" loading="lazy"><figcaption>Campus from above</figcaption></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/revslider/join-our-staff-1/Pool0021.jpg" alt="Olympic-sized outdoor pool" loading="lazy"><figcaption>Olympic-sized pool</figcaption></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2026/11/LuHi-Summer-Programs-The-Ultimate-Camp-Tour.webp" alt="Aerial view of the turf field surrounded by trees" loading="lazy"><figcaption>Turf field</figcaption></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2024/02/athletic-header-scaled-e1708539387627.jpg" alt="Outdoor basketball courts" loading="lazy"><figcaption>Outdoor courts</figcaption></figure>
+      <figure><img src="https://luhisummercamps.org/wp-content/uploads/2024/02/transportation-1-scaled.jpg" alt="LuHi camp bus on campus" loading="lazy"><figcaption>Camp buses</figcaption></figure>
+      <figure class="wide"><img src="https://luhisummercamps.org/wp-content/uploads/2022/05/LUHICAMPMAP05102022-v2.png" alt="Illustrated map of the 32-acre LuHi campus" loading="lazy" style="object-fit:cover;object-position:center"><figcaption>Campus map</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT STEPS -->
+<section class="sec sec--wash" id="next" aria-labelledby="next-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="rule" aria-hidden="true"></span>
+      <h2 id="next-title">Ready when you are</h2>
+    </div>
+    <div class="steps">
+      <a class="step step--enroll" href="https://luhisummercamps.org/enroll/"><i class="fa-solid fa-pencil" aria-hidden="true"></i><span><h3>Register</h3><p>Summer 2027 registration is open. Reserve a spot with a deposit.</p><span class="go">Enroll now <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></span></a>
+      <a class="step step--info" href="https://luhisummercamps.org/contact/"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span><h3>Get info</h3><p>Ask about programs, buses, or pricing. Office open weekdays 9am–4pm.</p><span class="go">Contact us <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></span></a>
+      <a class="step step--tour" href="https://luhisummercamps.org/plan-a-tour/"><i class="fa-regular fa-calendar-days" aria-hidden="true"></i><span><h3>Schedule a tour</h3><p>See the 32-acre campus in person with a private tour.</p><span class="go">Book a tour <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i></span></span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="foot-in foot-top">
+    <a href="https://luhisummercamps.org/" aria-label="LuHi Summer Programs home"><img src="https://luhisummercamps.org/wp-content/smush-webp/2023/12/logo-blue-300x91.png.webp" alt="LuHi Summer Programs" width="300" height="91"></a>
+    <div class="foot-cta">
+      <h2>Play. Discover. Create.</h2>
+      <div class="btns">
+        <a class="btn btn--blue" href="https://luhi.campbrainregistration.com/">Enroll Now</a>
+        <a class="btn btn--grass" href="https://calendly.com/summer-programs/tour-of-luhi-summer-programs">Schedule a Tour</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-in foot-mid">
+    <div class="foot-contact">
+      <div><h4>Location</h4><p><a href="https://maps.app.goo.gl/MWsGifHEjMtAK6YM7">131 Brookville Road<br>Brookville NY 11545</a></p></div>
+      <div><h4>Email</h4><p><a href="mailto:summerprograms@luhi.org">summerprograms@luhi.org</a></p></div>
+      <div><h4>Phone</h4><p><a href="tel:+15166261100">(516) 626-1100</a></p></div>
+    </div>
+    <div class="foot-social">
+      <h3>Follow us on social media</h3>
+      <div class="icons">
+        <a class="fb" href="https://www.facebook.com/WelcomeToLuHi/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a class="yt" href="https://www.youtube.com/@luhisummerprograms9881" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        <a class="ig" href="https://www.instagram.com/luhisummerpro/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-in foot-bottom">
+    <p>Copyright &copy; 2026 LuHi Summer Camps. All Rights Reserved<br>Powered by <a href="https://one18media.com/">ONE18MEDIA</a></p>
+    <nav aria-label="Legal"><a href="https://luhisummercamps.org/privacy-policy/">Privacy Policy</a><a href="https://luhisummercamps.org/terms-conditions/">Terms &amp; Conditions</a></nav>
+  </div>
+</footer>
+
+<script>
+/* Accessible tabs: used by the parent topics and the photo toggle */
+function tabs(list){
+  const btns=[...list.querySelectorAll('[role="tab"]')];
+  const select=(b,focus)=>{
+    btns.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+    if(focus)b.focus();
+  };
+  btns.forEach((b,i)=>{
+    b.addEventListener('click',()=>select(b));
+    b.addEventListener('keydown',e=>{
+      const k=e.key;let j=null;
+      if(k==='ArrowDown'||k==='ArrowRight')j=(i+1)%btns.length;
+      if(k==='ArrowUp'||k==='ArrowLeft')j=(i-1+btns.length)%btns.length;
+      if(k==='Home')j=0;if(k==='End')j=btns.length-1;
+      if(j!==null){e.preventDefault();select(btns[j],true)}
+    });
+  });
+}
+document.querySelectorAll('[role="tablist"]').forEach(tabs);
+
+/* Header: blue sticky bar after scrolling past the hero top (live site behavior) + mobile menu */
+(()=>{const h=document.getElementById('site-head');const on=()=>h.classList.toggle('is-stuck',scrollY>200);addEventListener('scroll',on,{passive:true});on();
+const b=h.querySelector('.head-burger'),m=document.getElementById('head-mobile');b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');b.firstElementChild.className=o?'fa-solid fa-xmark':'fa-solid fa-bars'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open'))b.click()})})();
+</script>
+</body>
+</html>
